@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" role="img" aria-labelledby="diagram-title diagram-desc">
+<title id="diagram-title">Policy, reference monitor, and assurance</title>
+<desc id="diagram-desc">An intended rule becomes a mediated decision. Evidence from review and tests checks that decision against the rule.</desc>
+<rect width="760" height="270" rx="18" fill="#eff6f8"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#112c40">
+<text x="380" y="55" font-size="29" font-weight="700">From intention to evidence</text>
+<g fill="#fff" stroke="#5c8390" stroke-width="2">
+<rect x="25" y="96" width="206" height="102" rx="12"/>
+<rect x="277" y="96" width="206" height="102" rx="12"/>
+<rect x="529" y="96" width="206" height="102" rx="12"/>
+</g>
+<g font-size="23" font-weight="700"><text x="128" y="137">Policy</text><text x="380" y="137">Monitor</text><text x="632" y="137">Assurance</text></g>
+<g font-size="16"><text x="128" y="168">What is allowed?</text><text x="380" y="168">Who checks it?</text><text x="632" y="168">What proves it?</text></g>
+<text x="380" y="235" font-size="16">Evidence is limited to what the test or argument actually covers.</text>
+</g>
+<path d="M238 147h32m-10-8 10 8-10 8m230-8h32m-10-8 10 8-10 8" fill="none" stroke="#166879" stroke-width="3"/>
+</svg>

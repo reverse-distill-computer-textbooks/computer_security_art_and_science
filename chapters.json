@@ -1,0 +1,212 @@
+[
+  {
+    "file": "chapters/guide.md",
+    "title": "Reading map",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · An Overview of Computer Security",
+    "part": "I · Introduction"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Access Control Matrix",
+    "part": "II · Foundations"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Foundational Results",
+    "part": "II · Foundations"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Security Policies",
+    "part": "III · Policy"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Confidentiality Policies",
+    "part": "III · Policy"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Integrity Policies",
+    "part": "III · Policy"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Availability Policies",
+    "part": "III · Policy"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Hybrid Policies",
+    "part": "III · Policy"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Noninterference and Policy Composition",
+    "part": "III · Policy"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Basic Cryptography",
+    "part": "IV · Implementation I: Cryptography"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Key Management",
+    "part": "IV · Implementation I: Cryptography"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Cipher Techniques",
+    "part": "IV · Implementation I: Cryptography"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Authentication",
+    "part": "IV · Implementation I: Cryptography"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Design Principles",
+    "part": "V · Implementation Ii: Systems"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Representing Identity",
+    "part": "V · Implementation Ii: Systems"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Access Control Mechanisms",
+    "part": "V · Implementation Ii: Systems"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · Information Flow",
+    "part": "V · Implementation Ii: Systems"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · Confinement Problem",
+    "part": "V · Implementation Ii: Systems"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19 · Introduction to Assurance",
+    "part": "VI · Assurance"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20 · Building Systems with Assurance",
+    "part": "VI · Assurance"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21 · Formal Methods",
+    "part": "VI · Assurance"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "22 · Evaluating Systems",
+    "part": "VI · Assurance"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "23 · Malware",
+    "part": "VII · Special Topics"
+  },
+  {
+    "file": "chapters/24.md",
+    "title": "24 · Vulnerability Analysis",
+    "part": "VII · Special Topics"
+  },
+  {
+    "file": "chapters/25.md",
+    "title": "25 · Auditing",
+    "part": "VII · Special Topics"
+  },
+  {
+    "file": "chapters/26.md",
+    "title": "26 · Intrusion Detection",
+    "part": "VII · Special Topics"
+  },
+  {
+    "file": "chapters/27.md",
+    "title": "27 · Attacks and Responses",
+    "part": "VII · Special Topics"
+  },
+  {
+    "file": "chapters/28.md",
+    "title": "28 · Network Security",
+    "part": "VIII · Practicum"
+  },
+  {
+    "file": "chapters/29.md",
+    "title": "29 · System Security",
+    "part": "VIII · Practicum"
+  },
+  {
+    "file": "chapters/30.md",
+    "title": "30 · User Security",
+    "part": "VIII · Practicum"
+  },
+  {
+    "file": "chapters/31.md",
+    "title": "31 · Program Security",
+    "part": "VIII · Practicum"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "A · Lattices",
+    "part": "IX · Appendices"
+  },
+  {
+    "file": "chapters/b.md",
+    "title": "B · The Extended Euclidean Algorithm",
+    "part": "IX · Appendices"
+  },
+  {
+    "file": "chapters/c.md",
+    "title": "C · Entropy and Uncertainty",
+    "part": "IX · Appendices"
+  },
+  {
+    "file": "chapters/d.md",
+    "title": "D · Virtual Machines",
+    "part": "IX · Appendices"
+  },
+  {
+    "file": "chapters/e.md",
+    "title": "E · Symbolic Logic",
+    "part": "IX · Appendices"
+  },
+  {
+    "file": "chapters/f.md",
+    "title": "F · The Encryption Standards",
+    "part": "IX · Appendices"
+  },
+  {
+    "file": "chapters/g.md",
+    "title": "G · Example Academic Security Policy",
+    "part": "IX · Appendices"
+  },
+  {
+    "file": "chapters/h.md",
+    "title": "H · Programming Rules",
+    "part": "IX · Appendices"
+  },
+  {
+    "file": "chapters/lab-access.md",
+    "title": "Lab · Who may approve a request?",
+    "part": "Practice"
+  },
+  {
+    "file": "chapters/lab-flow.md",
+    "title": "Lab · What can the public output reveal?",
+    "part": "Practice"
+  }
+]
