@@ -1,134 +1,171 @@
 # G · Example Academic Security Policy
 
+The book's appendix gives a real university's acceptable-use and electronic-communications policies as an example of a natural-language policy. These notes do not reproduce that text; they explain the structure and the security reasoning behind each part, using chapters 4 (policies), 14 (design principles) and 30 (user security). Study material only, not legal or institutional guidance.
+
+**Learning outcomes.** After this appendix you can:
+
+- describe the four documents in a typical academic policy set and the security goal each part serves;
+- identify the design principles behind exceptional-access rules;
+- distinguish what a policy requires, what a mechanism enforces and what users are merely told.
+
+**The policy set at a glance.**
+
+| Document | Audience | Main job |
+|---|---|---|
+| Acceptable-use policy (G.1) | every user of campus computing | conditions of access and prohibited conduct |
+| Electronic-communications policy (G.2) | whole institution | privacy, security, retention and exceptional access for e-mail and similar records |
+| User advisories (G.3) | ordinary users | plain-language explanation of what G.2 means in practice |
+| Allowable-use rules (G.4) | administrators and users | who may use communication services, and for what |
+
 ## G.1 Read acceptable use as an institutional agreement
 
-An acceptable-use policy describes who receives computing access and what responsibilities accompany it. This appendix is historical study material, not current institutional or legal guidance. Compare a proposed activity with the policy version applicable to the account and service.
+An acceptable-use policy (AUP) is the contract between the institution and each account holder: access is granted *on condition* of following the rules. In chapter 4's terms it states which actions lead to non-secure states, written for people rather than for a reference monitor.
 
 ### G.1.1 Identify the policy’s audience and reasons
 
-An introduction should identify covered technologies and persons and explain why limits exist. In an academic setting, protecting shared resources must coexist with legitimate teaching and research. State scope before deciding how a generic rule applies to a particular user.
+The introduction fixes scope (which systems, networks and people are covered) and gives the reasons for limits: shared resources, legal obligations and the institution's teaching and research mission. *Security reasoning:* a rule without stated scope cannot be applied consistently, and stated reasons let users and reviewers judge cases the rules did not foresee.
 
 ### G.1.2 Balance access privileges with obligations
 
-Access supports institutional activity but imposes responsibilities such as respecting other accounts and shared capacity. Make expected behavior understandable to people with different technical backgrounds. A group’s authorization to use a service does not automatically authorize use of every dataset there.
+Access is a privilege tied to responsibilities: protect your credentials, use only resources you are authorised for, and respect other users' work and capacity. *Security reasoning:* one person per account gives **accountability**; logs mean something only if an account maps to one responsible individual, so sharing passwords undermines auditing (chapter 25). Authorisation to use a service is not authorisation for every dataset on it (least privilege).
 
 ### G.1.3 Distinguish privacy from privacy guarantees
 
-A service can respect personal communications while still processing limited information for legitimate operation. Explain what users should expect and who can approve exceptions. Do not promise confidentiality that the configuration, procedure and governing policy cannot jointly provide.
+The policy promises to respect users' privacy but states that operators may encounter or examine data while running and protecting the systems. *Security reasoning:* the policy must not promise **confidentiality** that mechanisms and procedures cannot deliver; an honest statement sets expectations so users choose suitable channels for sensitive material.
 
 ### G.1.4 Identify a fair route for enforcement
 
-When rules appear to conflict or a concern arises, use the designated reporting and review channels rather than taking action against another account. Specify oversight, required evidence and responsible officials. Procedures matter as much as the wording of a prohibition.
+The policy names who investigates suspected violations, which sanctions apply (loss of access, institutional discipline, referral under law) and how the user is treated. *Security reasoning:* enforcement through designated officials and due process prevents vigilante "counter-attacks" between users and keeps evidence trustworthy. Procedure is as much part of the policy as the prohibition.
 
 ### G.1.5 Describe unacceptable actions concretely
 
-Give clear examples of conduct outside approved use, particularly behavior that interferes with other people or uses resources without authority. Explain how users can ask for an exception. Written authorization should describe what is permitted instead of relying on assumptions about intent.
+Typical categories: using others' accounts, forging identity, interfering with systems or other users, accessing data without authority, harassment, and commercial or illegal use. *Security reasoning:* forgery threatens integrity and accountability, interference threatens **availability**, unauthorised access threatens confidentiality. Concrete examples reduce ambiguity; an exception process stops people improvising.
 
 ### G.1.6 Keep authoritative references discoverable
 
-Point readers to maintained policies and contacts for interpretation, exceptions and reports. A handout is useful for orientation but can become stale. Include the current policy owner and record the version consulted when a consequential use decision is made.
+The AUP ends by naming where to get interpretations, report problems and find the governing documents. Policies change, so this avoids decisions based on stale copies.
 
 ## G.2 Understand the communications policy as a fuller framework
 
-A communications policy covers use, privacy, security, retention and exceptional access together. These topics interact: a justified retention period does not authorize broad reading of retained material. Read the sections as related decisions, not isolated endorsements of technical capability.
+The electronic-communications policy (ECP) is a longer, system-wide document covering use, privacy, security, retention and access without consent together. Its parts interact: keeping backups for a stated period does not authorise reading them.
 
 ### G.2.1 Establish service scope before interpreting obligations
 
-Identify whether a communication uses institutional resources and which users and records are covered. A policy introduction supplies context, not every operational exception. Verify the applicable version and governing service before using a historical example to interpret a present-day workflow.
+The introduction states the purpose and which communications are covered (typically those using institutional resources, or institutional records wherever stored). Scope is the first question in any policy analysis.
 
 ### G.2.2 Separate everyday rules and exceptional authorities
 
-General provisions state the normal expectations and identify where a later section qualifies them. Read definitions before moving between use, privacy and retention clauses. An apparent exception in one section may only apply to a carefully defined instance.
+General provisions set the default expectations and flag where later sections create exceptions. *Security reasoning:* writing the default as "no access" and listing narrow exceptions is the **fail-safe defaults** principle applied to people.
 
 ### G.2.3 Evaluate proposed use in context
 
-Use choices depend on the actor, resource, purpose and impact, not just whether a device will let the action succeed. Controlled incidental use can differ from high-volume or unrelated activity. Refer unsettled cases to the responsible policy owner before extending access.
+Institutional resources are for institutional purposes; limited incidental personal use is allowed if it does not interfere with work or others and is not otherwise prohibited (commercial use, implying institutional endorsement, misrepresenting identity). *Security reasoning:* a bright line banning all personal use would be ignored (psychological acceptability); a conditional allowance keeps the rule enforceable and protects availability.
 
 ### G.2.4 Limit access to communications data
 
-Confidentiality depends on preventing unnecessary human and system access. Establish a purpose, authorized scope and review process. Do not infer blanket permission from ownership of servers or from an administrator’s ability to read technical records.
+The core privacy rule: the institution does not examine or disclose a person's communications without consent except in narrowly defined circumstances (for example, when required by law, when there is substantiated reason to believe a serious violation has occurred, or in urgent operational emergencies), each needing authorisation by a designated official and limited to the least access necessary. *Security reasoning:* this is **separation of privilege** (a technician's ability to read mail is not permission; a second party must authorise), **least privilege** (minimal perusal), and **complete mediation** (every exceptional access goes through the same approval path).
 
 ### G.2.5 Make protective obligations actionable
 
-Use protective settings suitable for the data classification and explain how people can report lost devices or unexpected access. Define roles for users and operators so neither assumes the other is solely responsible. Verify changes with account-safe checks rather than monitoring unrelated communications.
+The institution makes reasonable efforts to secure systems; users protect credentials and report problems; operators who see content incidentally must not use or disclose it. *Security reasoning:* split responsibility, and rules constrain operators' unavoidable access where mechanisms cannot.
 
 ### G.2.6 Decide retention and disposition together
 
-Keep data only for documented periods and purposes, subject to governing obligations and exceptions. Include backups and recoverable copies when stating disposition expectations. Preserve authorized records where required without turning retention into permission to reuse their contents for a different purpose.
+Communications may persist in backups and logs after a user deletes them; retention follows records schedules and legal holds. *Security reasoning:* deletion from a mailbox is not secure erasure (chapter 29's remanence issues), so users must be told; retention exists for availability and legal duty, and must not become a licence to reuse content.
 
 ### G.2.7 Use the policy’s own vocabulary
 
-Policy definitions may distinguish account holders, records, service operators and access in ways that ordinary language does not. Carry those definitions into decisions and diagrams. Do not let one shorthand label collapse roles that have different responsibilities or approval powers.
+A definitions appendix gives precise meanings to terms such as holder, record, consent, use and disclosure. Precise terms bring a natural-language policy closer to a specification; ambiguity breeds loopholes.
 
 ### G.2.8 Use related authorities to resolve scope
 
-References help identify the governing framework for a decision and point to specialized handling rules. Confirm versions and whether they apply to the same service and user group. A linked document can supplement policy without universally overriding it.
+A references appendix lists laws and other institutional policies (records, privacy, conduct) that also apply. A policy is one layer in a hierarchy, so it must say which authority governs conflicts.
 
 ### G.2.9 Treat access without consent as exceptional
 
-Exceptional access requires the actual institutional process, including a specific authority and documented scope. Do not infer permission from a plausible organizational benefit alone. Seek formal review and minimize what is accessed and retained; the appendix is not authorization to act.
+A procedures appendix spells out how access without consent is requested, who approves, how it is documented, and when the affected person is notified (afterwards, if not beforehand). *Security reasoning:* documentation and notification provide **auditing** and deterrence against abuse by insiders, who are the parties best placed to misuse the access.
 
 ## G.3 Translate policy into everyday usable advice
 
-User-facing advisories should make limits and practical decisions recognizable without replacing the complete policy. Start with common workflows such as sharing, reporting and recovery. Show where authoritative advice is available when readers face circumstances not covered by a short guide.
+User advisories restate the ECP in plain language for the people who actually make day-to-day choices. *Security reasoning:* a policy users cannot understand is not followed; advisories serve psychological acceptability without replacing the authoritative text.
 
 ### G.3.1 Tell readers who the notice is for
 
-Give the notice’s scope and direct users to the applicable complete policy. A brief advisory works best when its audience can immediately tell whether it applies to an institutional account, device or service. Use concrete examples without implying that they are exhaustive.
+States the audience and points to the full policy.
 
 ### G.3.2 Assign responsibilities people can perform
 
-Users can often check destinations, protect credentials and promptly report mistakes. Avoid assigning tasks they cannot actually verify, such as silently policing backend storage. Give one clear route for escalation and explain what information is useful to include without exposing confidential content.
+Users protect passwords, check recipients and report incidents: duties they can actually perform and verify.
 
 ### G.3.3 Set realistic expectations before a sensitive choice
 
-Users should know the ordinary operating context and any documented exceptions before deciding what they transmit. Naming privacy expectations helps people select an appropriate channel. Do not suggest that deleting a message from one screen necessarily removes every retained copy.
+The institution respects privacy but cannot promise absolute privacy; users who know this pick other channels for sensitive matters.
 
 ### G.3.4 Explain how privacy is supported
 
-Privacy comes from limited permissions, defined processes and technical controls. Identify which mechanism protects which information; a protected connection does not determine whether the authorized recipient can retain it. Readers need both workflow guidance and a place to ask case-specific questions.
+Describes the protections (consent rule, authorised exceptions, least perusal, technical controls). Each protects something different: transport encryption does not stop a recipient forwarding a message.
 
 ### G.3.5 Name what a service cannot promise
 
-Retention, receipt by others and authorized exceptions can limit control over communications. Explain those limits at the decision point, not only in dense terms. An honest limitation helps users choose an approved alternative for a sensitive task.
+Messages may persist in backups, be disclosed under legal process or public-records law, be seen incidentally by operators, or be forwarded. Stating limits at the point of decision protects more than burying them.
 
 ### G.3.6 Give practical choices for sensitive use
 
-Guide users toward approved accounts, reliable sign-in, clear recipient checks and appropriate storage. If a warning appears, describe the approved escalation path rather than asking users to improvise. This helps security decisions remain feasible when someone is busy or uncertain.
+E-mail can be forged and read in transit unless protected: use strong authentication, verify unexpected requests, and use encryption or approved channels for sensitive data.
 
 ## G.4 Turn allowable use into a decision table
 
-List eligible actors, permitted purposes, important restrictions and who can approve exceptions. Separate resource use from handling protected content within it. This makes a practical policy easier to apply consistently without converting every vague phrase into an unwarranted blanket permission.
+The allowable-use rules make the ECP operational for one campus by answering, for any proposed use: *who* is asking, *for what purpose*, under *which restrictions*, and *who can approve an exception*.
 
 ### G.4.1 Describe what the use rules accomplish
 
-The purpose explains why a rule exists, such as keeping shared resources available and supporting the institution’s mission. It helps evaluate novel cases while explicit conditions and approval processes still govern the decision. Do not treat broad mission language as permission by itself.
+Purpose (support the mission, keep shared services available) guides novel cases but grants no permission by itself.
 
 ### G.4.2 Define terms that determine eligibility
 
-Distinguish account sponsorship, authorized user categories, institutional activities and third-party use. Technical access may remain available after eligibility changes, so the definition must not depend only on whether credentials still work. Track who owns the corresponding administrative change.
+Defines user classes (faculty, staff, students, sponsored affiliates) and institutional activity. *Security reasoning:* eligibility must not depend on whether credentials still work; when someone's status ends, an administrative process must revoke access (chapter 16's revocation problem).
 
 ### G.4.3 Tie policy statements to an actual decision
 
-A rule should identify a responsible role and a condition that can be checked. Separate the default permission from permission approved for a specific exception. Write decision records with enough context for later review without recording unnecessary personal details.
+Each rule names a responsible role and a checkable condition, separating default permission from approved exceptions.
 
 ### G.4.4 Check whether a person belongs to an eligible class
 
-Eligibility depends on the relevant relationship and resource rules, not merely on possession of a credential. A visiting collaborator may require a sponsor, expiration and limited scope. Confirm the service’s approved process before creating durable access.
+Lists who may use the services; non-members need a sponsor, a purpose and an expiry date. This is least privilege applied over time.
 
 ### G.4.5 Consider purpose, impact and scope together
 
-An approved service can support multiple activities, with conditions on resource impact or information handling. Compare the proposed purpose and affected users with documented terms. If an activity materially changes from its original approved purpose, re-evaluate rather than assuming authorization transfers.
+Allowed uses are institutional business plus limited incidental personal use. If an activity changes purpose or scale, re-evaluate rather than assume the old approval carries over.
 
 ### G.4.6 Make boundaries and exceptions explicit
 
-Restrictions should distinguish prohibited activity from activities allowed after documented review. Clear constraints help avoid arbitrary enforcement and make it easier to protect shared services. When conditions are unclear, seek interpretation before proceeding rather than relying on technical affordances.
+Separates what is forbidden outright from what is allowed after review.
 
 ### G.4.7 Keep a trace to current governing material
 
-Related policies can govern privacy, academic activity or records treatment separately. Maintain links and record relevant versions, and note which authority handles conflicts. This reduces the chance of applying an outdated, historical example to a current account.
+Links to related policies keep local rules consistent with the system-wide policy.
 
 ## Decide a classroom example
 
-A new teaching assistant needs example messages for an exercise. Provide fictional messages with the same format rather than real student correspondence. Purpose, role, and data scope all matter: assignment to teach does not authorize arbitrary access to existing communications.
+A new teaching assistant needs example messages for an exercise. Provide fictional messages with the same format rather than real student correspondence. Purpose, role and data scope all matter: being assigned to teach does not authorise access to existing communications, which under G.2.4 would need consent or an authorised exception.
 
+## Common mistakes and exam traps
+
+- **Capability is not authority.** An administrator who *can* read mail is not thereby *permitted* to.
+- **Privacy is not a guarantee.** Policies promise procedures and limits, not absolute secrecy.
+- **Deletion is not erasure.** Backups and retention schedules keep copies.
+- **Advisories do not override the policy.** They explain it.
+
+## Practice problems
+
+**1.** Which security goal does a ban on sharing account passwords mainly serve, and why?
+
+**Solution.** Accountability (and through it integrity and confidentiality): audit records name accounts, so they identify a responsible person only if each account has exactly one user. Shared passwords make logs unattributable and bypass per-person authorisation.
+
+**2.** Map the "access without consent" rules onto two design principles.
+
+**Solution.** Separation of privilege: technical ability is not enough; a designated official must authorise. Least privilege: access is limited to what the justified purpose needs. (Complete mediation and auditing also apply: every request goes through the same documented path and is recorded.)
+
+**3.** A former student's account still works a month after graduation. What does the policy reasoning say?
+
+**Solution.** Eligibility, not working credentials, determines authorisation. The person is no longer in an eligible class without sponsorship, so the account should have been revoked; the gap is a process failure in G.4's eligibility rules.
